@@ -1,6 +1,5 @@
 node_modules
 .env
-*.7z
 *.zip
 *.gz
 node_modules*
